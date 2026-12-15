@@ -1,0 +1,29 @@
+{
+  "chain": "Carso Diligence Lookback Chain",
+  "seq": 78,
+  "date": "2026-12-15",
+  "prev_root": "9a63016733fdf75510bcbda24493e3b32e7c0741372f1f7edd83a31aa083caff",
+  "merkle_root": "c04e0609e499f4b292a4f7b3ae401c6cc54ab7b91d6d04a711ea5ae5eb8fbf58",
+  "leaf_count": 1,
+  "hash_alg": "sha256",
+  "merkle_rule": "rfc6962-v2",
+  "root_key_id": "diligence-chain-root-2026-09",
+  "root_signature": "HuELjbHoYR06yy53Yqh5sHMVF2lJ3ruVAJTG3t0FKz+piVniGrMnW9qFeyzDhO3lm7twAYSXwSPNDUNPZdTTCQ==",
+  "timestamps": [
+    {
+      "tsa": "freetsa",
+      "token": "root.freetsa.tsr"
+    },
+    {
+      "tsa": "digicert",
+      "token": "root.digicert.tsr"
+    }
+  ],
+  "leaves": [
+    {
+      "type": "source-snapshot",
+      "hash": "c04e0609e499f4b292a4f7b3ae401c6cc54ab7b91d6d04a711ea5ae5eb8fbf58",
+      "proof": []
+    }
+  ]
+}
